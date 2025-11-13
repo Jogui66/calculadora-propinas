@@ -8,5 +8,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: 'calculadora-propinas'
+  base: '/calculadora-propinas'
 })
